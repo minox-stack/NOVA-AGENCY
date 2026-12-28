@@ -21,6 +21,7 @@ The source of novadz.space: plain HTML, CSS and JavaScript, published to GitHub 
 | `about.html`, `about-ar.html` | About NOVA AGENCY |
 | `mohamed-amine-hebilez.html`, `mohamed-amine-hebilez-ar.html` | The founder's profile |
 | `styles.css`, `script.js`, `fx.js` | Home page styles, interactions and effects |
+| `nova-tab.js`, `nova-tab.css` | The Nova AI tab. Put the address of the published Nova in `PUBLISHED` |
 | `pages.css` | Styles of the About and profile pages |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI tools |
 | `assets/` | Photo, logos, project images, icons |
