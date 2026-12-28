@@ -1,11 +1,11 @@
 /* The "Nova AI" tab: clients talk to the agency's AI without leaving the portfolio.
    Nova runs on its own server, because its key must never be on this public website. */
 (() => {
-  /* The address of Nova after it is published, for example 'https://nova-agency-ai.vercel.app'.
-     While it is empty the tab stays hidden on the live website. */
-  const PUBLISHED = '';
+  /* The address of the published Nova (Cloudflare Workers).
+     Empty it to hide the tab on the live website. */
+  const PUBLISHED = 'https://nova-agency-ai.novaspace.workers.dev';
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
-  const NOVA = local ? 'http://localhost:5700' : PUBLISHED;
+  const NOVA = local && !location.search.includes('live') ? 'http://localhost:5700' : PUBLISHED; // ?live tries the published one from this computer
   if (!NOVA) return;
 
   const ar = document.documentElement.lang === 'ar', root = document.documentElement, header = document.querySelector('.nav'), main = document.getElementById('main');
