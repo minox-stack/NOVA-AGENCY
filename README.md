@@ -13,7 +13,7 @@ NOVA AGENCY has no social media accounts — the website is its only official ch
 
 ## This repository
 
-The source of novadz.space: plain HTML, CSS and JavaScript, published to GitHub Pages on every push to `main`.
+The source of novadz.space: plain HTML, CSS and JavaScript, published automatically on every push to `main`.
 
 | File | What it is |
 | --- | --- |
