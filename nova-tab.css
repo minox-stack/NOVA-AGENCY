@@ -17,10 +17,14 @@ html[lang="ar"] .nova-tabs button { font-family: "Cairo", var(--body); font-size
 .nova-wait { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; text-align: center; color: var(--text); font-weight: 600; font-size: 18px; padding: 24px; }
 .nova-wait img { width: 112px; height: 112px; border-radius: 50%; background: #2a0812; box-shadow: 0 0 0 2px var(--red), 0 0 60px rgba(250, 29, 76, .6); animation: novaBeat 1.4s ease-in-out infinite alternate; }
 .nova-wait.failed { z-index: 2; background: #12040a; }
-.nova-wait p { margin: 0; }
+.nova-wait p { margin: 0; } .nova-wait small { color: var(--muted); font-size: 13px; font-weight: 400; }
 .nova-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 @keyframes novaBeat { to { transform: scale(1.06); box-shadow: 0 0 0 2px var(--red), 0 0 90px rgba(250, 29, 76, .95); } }
 .nova-open, .nova-open body { overflow: hidden; }
+/* nothing behind Nova is drawn or animated */
+.nova-open .bg-fx { display: none; }
+.nova-open main, .nova-open footer { visibility: hidden; }
+.nova-open main *, .nova-open main *::before, .nova-open main *::after { animation-play-state: paused !important; }
 .nova-open .wa-fab, .nova-open .progress, .nova-open .cursor, .nova-open .cursor-dot, .nova-open .fx-layer { display: none; }
 
 @media (max-width: 960px) {

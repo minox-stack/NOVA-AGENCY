@@ -44,6 +44,7 @@
   const frame = (t) => {
     const dt = Math.min(64, t - last);
     last = t;
+    if (root.classList.contains('nova-open')) { requestAnimationFrame(frame); return; } // the Nova tab covers the page: leave it all the power
     if (lenis) lenis.raf(t);
     for (let i = 0; i < tasks.length; i++) tasks[i](t, dt);
     requestAnimationFrame(frame);
